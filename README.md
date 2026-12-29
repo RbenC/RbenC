@@ -5,5 +5,5 @@
 ### Carrier Billing 
 ### 
 
-| Ecommerce | Carrier Billing |Datadog | Grafana | PRTG |
+| Ecommerce | Carrier Billing | Datadog | Grafana | PRTG | 
 
