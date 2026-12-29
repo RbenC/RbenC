@@ -5,6 +5,7 @@
 ### Carrier Billing 
 ### 
 | Áreas | Estado |
+|-------|--------|
 | Ecommerce | En curso |
 | Carrier Billing | En curso |
 | Datadog | En curso |
