@@ -4,11 +4,6 @@
 ### Ecommerce
 ### Carrier Billing 
 ### 
-| Áreas | Estado |
-|-------|--------|
-| Ecommerce | En curso |
-| Carrier Billing | En curso |
-| Datadog | En curso |
-| Grafana | En curso |
-| PRTG | En curso |
+
+| Ecommerce | Carrier Billing |Datadog | Grafana | PRTG |
 
